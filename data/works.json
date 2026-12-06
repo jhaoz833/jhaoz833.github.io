@@ -1,15 +1,5 @@
 [
   {
-    "slug": "排列",
-    "title": "排列",
-    "year": "2026",
-    "tags": ["灵感"],
-    "image": "/images/works/排列.webp",
-    "description": "一层层楼的排列，在耀眼的阳光下，渐入佳境。",
-    "featured": true,
-    "acquired": "2026-09-01"
-  },
-  {
     "slug": "fog-island",
     "title": "雾岛",
     "year": "2024",
